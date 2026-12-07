@@ -1,0 +1,20 @@
+{
+  "name": "motion-lane",
+  "version": "0.1.0",
+  "description": "Render motion-graphics films written as seek(t) HTML pages to MP4, with a synthesized score and self-checks.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "motion": "bin/motion.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "playwright-core": "^1.63.0"
+  },
+  "scripts": {
+    "test": "python3 -m unittest discover -s . -p 'test_*.py' && test/smoke.sh"
+  }
+}
